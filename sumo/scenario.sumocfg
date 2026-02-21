@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <input>
+    <net-file value="net/urban.net.xml"/>
+    <route-files value="routes/traffic.rou.xml"/>
+    <additional-files value="additional/detectors.add.xml"/>
+  </input>
+  <time>
+    <begin value="0"/>
+    <end value="60"/>
+    <!-- step-length is commonly set via CLI as well -->
+  </time>
+</configuration>

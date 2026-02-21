@@ -1,0 +1,33 @@
+# Build artifacts
+build/
+cmake-build*/
+*.o
+*.a
+*.so
+
+# Outputs
+output/
+*.pcap
+*.tr
+*.csv
+*.log
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+.vscode/
+
+# Build artifacts
+
+CMakeFiles/
+CMakeCache.txt
+
+
+
+
+.idea/
+
+# OS

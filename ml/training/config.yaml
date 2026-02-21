@@ -1,0 +1,3 @@
+# Training configuration placeholder
+dataset_path: "../datasets/per_dataset.csv"
+model: "gbdt"
